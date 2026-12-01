@@ -1,0 +1,80 @@
+{
+  "name": "slow-network-kit",
+  "version": "0.1.0",
+  "description": "Detect online/offline, slow network, latency and connection stability with React, Next.js and PWA support",
+  "keywords": [
+    "network",
+    "offline",
+    "online",
+    "slow-network",
+    "latency",
+    "react-hooks",
+    "nextjs",
+    "pwa",
+    "connection",
+    "health-check"
+  ],
+  "license": "MIT",
+  "author": "Your Name <you@email.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/slow-network-kit.git"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/slow-network-kit#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/slow-network-kit/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./next": {
+      "types": "./dist/next.d.ts",
+      "import": "./dist/next.js",
+      "require": "./dist/next.cjs"
+    },
+    "./pwa": {
+      "types": "./dist/pwa.d.ts",
+      "import": "./dist/pwa.js",
+      "require": "./dist/pwa.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@typescript/typescript6": "^6.0.2",
+    "react": "^18.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
